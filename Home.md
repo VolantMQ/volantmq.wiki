@@ -1,1 +1,1 @@
-Welcome to the surgemq wiki!
+Welcome to the VolantMQ wiki!
